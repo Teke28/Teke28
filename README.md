@@ -1,67 +1,113 @@
-# TEKELE TESFAYE
-### Software Developer | Computer Science Graduate
+# 👋 Hi, I'm Tekele Tesfaye
 
-Building modern web applications through clean code, creative problem-solving, and continuous learning.
+### Software Developer | Full-Stack Web Developer | Computer Science Graduate
 
-I'm a Computer Science graduate with a strong interest in software engineering and full-stack web development. I enjoy designing and developing responsive web applications, solving technical challenges, and creating practical digital solutions.
+I am a Computer Science graduate passionate about software engineering, full-stack web development, and building modern digital solutions. I enjoy transforming ideas into functional, scalable, and user-friendly applications through clean code, creative problem-solving, and continuous learning.
 
----
-
-### PROFESSIONAL FOCUS
-
-- Full-Stack Web Development
-- Frontend Development
-- Backend Development
-- Database Design & Management
-- Software Engineering
-
-### TECHNICAL EXPERTISE
-
-| Category | Technologies |
-|---|---|
-| Frontend | HTML5, CSS3, JavaScript, React.js |
-| Backend | Node.js, Python |
-| Database | MySQL |
-| Development Tools | Git, GitHub, VS Code |
-| Other | REST APIs, Responsive Web Design |
-
-### SELECTED PROJECTS
-
-**01. SHILO Production**
-
-A modern creative production portfolio featuring responsive design and bilingual functionality.
-
-- Website: https://shilo-pro.vercel.app/
-- Technologies: React.js, JavaScript, CSS
-
-**02. Personal Developer Portfolio**
-
-A personal portfolio showcasing my background, technical capabilities, and development projects.
-
-- Website: https://teke28.github.io/portfolio
-
-**03. Palu Cafe Smart Menu**
-
-A digital menu solution designed to provide customers with an accessible online menu experience.
-
-- Website: https://teke28.github.io/Palu-cafe-smart-menu/
+- 💻 Focused on Full-Stack Web Development.
+- 🌱 Continuously exploring modern web technologies.
+- 🚀 Building responsive and practical digital solutions.
+- 🎯 Interested in software engineering and global remote opportunities.
 
 ---
 
-### GITHUB OVERVIEW
+## 🛠️ Technical Skills & Technologies
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Teke28&show_icons=true&hide_border=true&theme=github_dark)
+### 🎨 Frontend Development
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Teke28&layout=compact&hide_border=true&theme=github_dark)
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html](https://skillicons.dev/icons?i=html)" height="50" alt="HTML5" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=css](https://skillicons.dev/icons?i=css)" height="50" alt="CSS3" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" height="50" alt="JavaScript" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=ts](https://skillicons.dev/icons?i=ts)" height="50" alt="TypeScript" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=react](https://skillicons.dev/icons?i=react)" height="50" alt="React" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=nextjs](https://skillicons.dev/icons?i=nextjs)" height="50" alt="Next.js" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=tailwind](https://skillicons.dev/icons?i=tailwind)" height="50" alt="Tailwind CSS" />
+\</p>
+
+### ⚙️ Backend Development
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs](https://skillicons.dev/icons?i=nodejs)" height="50" alt="Node.js" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="50" alt="Python" />
+\</p>
+
+### 🗄️ Database Management & Backend Services
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="50" alt="MySQL" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres](https://skillicons.dev/icons?i=postgres)" height="50" alt="PostgreSQL" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" height="50" alt="MongoDB" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=supabase](https://skillicons.dev/icons?i=supabase)" height="50" alt="Supabase" />
+\</p>
+
+### ☁️ Deployment & Hosting
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=vercel](https://skillicons.dev/icons?i=vercel)" height="50" alt="Vercel" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=netlify](https://skillicons.dev/icons?i=netlify)" height="50" alt="Netlify" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="50" alt="GitHub Pages" />
+\</p>
+
+### 🧰 Development Tools & Platforms
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" height="50" alt="Git" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="50" alt="GitHub" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" height="50" alt="Visual Studio Code" />
+\</p>
 
 ---
 
-### LET'S CONNECT
+## 🚀 Featured Projects
 
-- **LinkedIn:** https://linkedin.com/in/tekele-tesfeye-36ba5a419
-- **GitHub:** https://github.com/Teke28
-- **Portfolio:** https://teke28.github.io/portfolio
+### 01. SHILO Production
+
+A modern creative production portfolio featuring responsive design, bilingual localization, and an engaging user experience.
+
+- **Live Website:** [https://shilo-pro.vercel.app/](https://shilo-pro.vercel.app/)
+- **Source Code:** [https://github.com/Teke28/shilo-pro](https://github.com/Teke28/shilo-pro)
+
+### 02. Personal Developer Portfolio
+
+A personal portfolio showcasing my professional background, technical capabilities, and development projects.
+
+- **Live Website:** [https://teke28.github.io/portfolio](https://teke28.github.io/portfolio)
+
+### 03. Palu Cafe Smart Menu
+
+A digital menu website designed to provide customers with an accessible and convenient online menu experience.
+
+- **Live Website:** [https://teke28.github.io/Palu-cafe-smart-menu/](https://teke28.github.io/Palu-cafe-smart-menu/)
 
 ---
 
-*Committed to continuous learning, technical excellence, and building meaningful software solutions.*
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Teke28&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=Teke28\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Teke28&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Teke28\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" alt="Most Used Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Teke28&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Teke28\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://linkedin.com/in/tekele-tesfeye-36ba5a419](https://linkedin.com/in/tekele-tesfeye-36ba5a419)">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Teke28](https://github.com/Teke28)">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40" alt="GitHub" />
+&#x20; \</a>
+\</p>
+
+- 🌐 **Portfolio:** [https://teke28.github.io/portfolio](https://teke28.github.io/portfolio)
+- 💼 **LinkedIn:** [https://linkedin.com/in/tekele-tesfeye-36ba5a419](https://linkedin.com/in/tekele-tesfeye-36ba5a419)
+- 📧 **Email:** [tasfeyetakele@gmail.com](mailto\:tasfeyetakele@gmail.com)
+- 🐙 **GitHub:** [https://github.com/Teke28](https://github.com/Teke28)
+
+---
+
+\<p align="center">   \<i>"Building meaningful solutions through technology, creativity, and continuous learning."\</i> \</p>
+
+\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
