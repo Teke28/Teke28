@@ -11,35 +11,47 @@ I am a Computer Science graduate passionate about software engineering, full-sta
 
 ---
 
-## 🛠️ Technical Skills & Technologies
 
-### 🎨 Frontend Development
+<h2>🛠️ Technical Skills & Technologies</h2>
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html](https://skillicons.dev/icons?i=html)" width="48" height="48" alt="HTML5" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=css](https://skillicons.dev/icons?i=css)" width="48" height="48" alt="CSS3" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" width="48" height="48" alt="JavaScript" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=ts](https://skillicons.dev/icons?i=ts)" width="48" height="48" alt="TypeScript" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=react](https://skillicons.dev/icons?i=react)" width="48" height="48" alt="React" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=nextjs](https://skillicons.dev/icons?i=nextjs)" width="48" height="48" alt="Next.js" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=tailwind](https://skillicons.dev/icons?i=tailwind)" width="48" height="48" alt="Tailwind CSS" />
-\</p>
+<h3>🎨 Frontend Development</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML5">
+  <img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS3">
+  <img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript">
+  <img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript">
+  <img src="https://skillicons.dev/icons?i=react" width="48" alt="React">
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="Next.js">
+  <img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS">
+</p>
 
-### ⚙️ Backend Development
+<h3>⚙️ Backend Development</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js">
+  <img src="https://skillicons.dev/icons?i=python" width="48" alt="Python">
+</p>
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=nodejs](https://skillicons.dev/icons?i=nodejs)" width="48" height="48" alt="Node.js" />   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="48" height="48" alt="Python" /> \</p>
+<h3>🗄️ Databases & Backend Services</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL">
+  <img src="https://skillicons.dev/icons?i=postgres" width="48" alt="PostgreSQL">
+  <img src="https://skillicons.dev/icons?i=mongodb" width="48" alt="MongoDB">
+  <img src="https://skillicons.dev/icons?i=supabase" width="48" alt="Supabase">
+</p>
 
-### 🗄️ Databases & Backend Services
+<h3>☁️ Deployment & Hosting</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vercel" width="48" alt="Vercel">
+  <img src="https://skillicons.dev/icons?i=netlify" width="48" alt="Netlify">
+  <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub Pages">
+</p>
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" width="48" height="48" alt="MySQL" />   \<img src="[https://skillicons.dev/icons?i=postgres](https://skillicons.dev/icons?i=postgres)" width="48" height="48" alt="PostgreSQL" />   \<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" width="48" height="48" alt="MongoDB" />   \<img src="[https://skillicons.dev/icons?i=supabase](https://skillicons.dev/icons?i=supabase)" width="48" height="48" alt="Supabase" /> \</p>
-
-### ☁️ Deployment & Hosting
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=vercel](https://skillicons.dev/icons?i=vercel)" width="48" height="48" alt="Vercel" />   \<img src="[https://skillicons.dev/icons?i=netlify](https://skillicons.dev/icons?i=netlify)" width="48" height="48" alt="Netlify" />   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="48" height="48" alt="GitHub Pages" /> \</p>
-
-### 🧰 Development Tools
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" width="48" height="48" alt="Git" />   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="48" height="48" alt="GitHub" />   \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" width="48" height="48" alt="VS Code" /> \</p>
+<h3>🧰 Development Tools</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git" width="48" alt="Git">
+  <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub">
+  <img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code">
+</p>
 
 
 ## 🚀 Featured Projects
