@@ -1,3 +1,4 @@
+
 # 👋 Hi, I'm Tekele Tesfaye
 
 ### Software Developer | Full-Stack Web Developer | Computer Science Graduate
@@ -10,7 +11,6 @@ I am a Computer Science graduate passionate about software engineering, full-sta
 - 🎯 Interested in software engineering and global remote opportunities.
 
 ---
-
 
 <h2>🛠️ Technical Skills & Technologies</h2>
 
@@ -43,7 +43,7 @@ I am a Computer Science graduate passionate about software engineering, full-sta
 <p align="left">
   <img src="https://skillicons.dev/icons?i=vercel" width="48" alt="Vercel">
   <img src="https://skillicons.dev/icons?i=netlify" width="48" alt="Netlify">
-  <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub Pages">
+  <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub">
 </p>
 
 <h3>🧰 Development Tools</h3>
@@ -53,6 +53,7 @@ I am a Computer Science graduate passionate about software engineering, full-sta
   <img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code">
 </p>
 
+---
 
 ## 🚀 Featured Projects
 
@@ -60,49 +61,58 @@ I am a Computer Science graduate passionate about software engineering, full-sta
 
 A modern creative production portfolio featuring responsive design, bilingual localization, and an engaging user experience.
 
-- **Live Website:** [https://shilo-pro.vercel.app/](https://shilo-pro.vercel.app/)
-- **Source Code:** [https://github.com/Teke28/shilo-pro](https://github.com/Teke28/shilo-pro)
+- **Live Website:** [SHILO Production](https://shilo-pro.vercel.app/)
+- **Source Code:** [GitHub Repository](https://github.com/Teke28/shilo-pro)
 
 ### 02. Personal Developer Portfolio
 
 A personal portfolio showcasing my professional background, technical capabilities, and development projects.
 
-- **Live Website:** [https://teke28.github.io/portfolio](https://teke28.github.io/portfolio)
+- **Live Website:** [Personal Portfolio](https://teke28.github.io/portfolio)
 
 ### 03. Palu Cafe Smart Menu
 
 A digital menu website designed to provide customers with an accessible and convenient online menu experience.
 
-- **Live Website:** [https://teke28.github.io/Palu-cafe-smart-menu/](https://teke28.github.io/Palu-cafe-smart-menu/)
+- **Live Website:** [Palu Cafe Smart Menu](https://teke28.github.io/Palu-cafe-smart-menu/)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Teke28&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=Teke28\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Teke28&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Teke28\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" alt="Most Used Languages" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Teke28&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Teke28&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most Used Languages">
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Teke28&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Teke28\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Teke28&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak">
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://linkedin.com/in/tekele-tesfeye-36ba5a419](https://linkedin.com/in/tekele-tesfeye-36ba5a419)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Teke28](https://github.com/Teke28)">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="40" alt="GitHub" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://linkedin.com/in/tekele-tesfeye-36ba5a419">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/Teke28">
+    <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub">
+  </a>
+</p>
 
-- 🌐 **Portfolio:** [https://teke28.github.io/portfolio](https://teke28.github.io/portfolio)
-- 💼 **LinkedIn:** [https://linkedin.com/in/tekele-tesfeye-36ba5a419](https://linkedin.com/in/tekele-tesfeye-36ba5a419)
-- 📧 **Email:** [tasfeyetakele@gmail.com](mailto\:tasfeyetakele@gmail.com)
-- 🐙 **GitHub:** [https://github.com/Teke28](https://github.com/Teke28)
+- 🌐 **Portfolio:** [teke28.github.io/portfolio](https://teke28.github.io/portfolio)
+- 💼 **LinkedIn:** [linkedin.com/in/tekele-tesfeye-36ba5a419](https://linkedin.com/in/tekele-tesfeye-36ba5a419)
+- 📧 **Email:** [tasfeyetakele@gmail.com](mailto:tasfeyetakele@gmail.com)
+- 🐙 **GitHub:** [github.com/Teke28](https://github.com/Teke28)
 
 ---
 
-\<p align="center">   \<i>"Building meaningful solutions through technology, creativity, and continuous learning."\</i> \</p>
+<p align="center">
+  <i>"Building meaningful solutions through technology, creativity, and continuous learning."</i>
+</p>
 
-\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
