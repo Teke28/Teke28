@@ -68,7 +68,7 @@ A modern creative production portfolio featuring responsive design, bilingual lo
 
 A personal portfolio showcasing my professional background, technical capabilities, and development projects.
 
-- **Live Website:** [Personal Portfolio](https://teke28.github.io/portfolio)
+- **Live Website:** [Personal Portfolio](https://teke28.github.io/New_Portfolio/)
 
 ### 03. Palu Cafe Smart Menu
 
@@ -102,7 +102,7 @@ A digital menu website designed to provide customers with an accessible and conv
   </a>
 </p>
 
-- 🌐 **Portfolio:** [teke28.github.io/portfolio](https://teke28.github.io/portfolio)
+- 🌐 **Portfolio:** [teke28.github.io/New_Portfolio](https://teke28.github.io/New_Portfolio/)
 - 💼 **LinkedIn:** [linkedin.com/in/tekele-tesfeye-36ba5a419](https://linkedin.com/in/tekele-tesfeye-36ba5a419)
 - 📧 **Email:** [tasfeyetakele@gmail.com](mailto:tasfeyetakele@gmail.com)
 - 🐙 **GitHub:** [github.com/Teke28](https://github.com/Teke28)
